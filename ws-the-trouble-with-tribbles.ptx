@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="ws-the-trouble-with-tribbles" label="ws-the-trouble-with-tribbles">
+<title>The Trouble with Tribbles</title>
+<page>
+    <p>
+      Here are Spock's given assumptions of Tribble population growth:
+      <ul>
+        <li>
+          <p>
+            Initial Population = 1
+          </p>
+        </li>
+        <li>
+          <p>
+            3 days (72 hours) on the space station
+          </p>
+        </li>
+        <li>
+          <p>
+            No deaths of tribbles while on board
+          </p>
+        </li>
+        <li>
+          <p>
+            10 offspring per litter of tribbles
+          </p>
+        </li>
+        <li>
+          <p>
+            12 hours between generations
+          </p>
+        </li>
+        <li>
+          <p>
+            All tribbles can have offspring (Dr. McCoy says, "They are born pregnant")
+          </p>
+        </li>
+      </ul>
+    </p>
+    <exercise>
+      <p>
+        Using these assumptions complete the following table for the number of tribbles at a given time.
+      </p>
+        <tabular top="medium" bottom="medium" left="medium" right="medium">
+          <row>
+            <cell>time (hours)</cell>
+            <cell>population</cell>
+          </row>
+          <row>
+            <cell>0</cell>
+            <cell>1</cell>
+          </row>
+          <row>
+            <cell>12</cell>
+            <cell>11</cell>
+          </row>
+          <row>
+            <cell>24</cell>
+            <cell></cell>
+          </row>
+          <row>
+            <cell>36</cell>
+            <cell></cell>
+          </row>
+          <row>
+            <cell>48</cell>
+            <cell></cell>
+          </row>
+          </tabular>
+    </exercise>
+    <exercise workspace="3.0in">
+      <p>
+        Sketch a graph of the points from the table above. Include a set of carefully labeled axes. (Be careful with the scales, they are different on each axis.)
+      </p>
+    </exercise>
+    <exercise workspace="2.0in">
+      <p>
+        Write out an exact exponential for the population of tribbles using the assumptions given above where <m>t</m> is the number of hours of growth.
+      </p>
+    </exercise>
+  </page>
+  <page>
+    
+    <exercise workspace="2.0in">
+      <p>
+      Compute an exponential regression using a graphing calculator and enter the results below. 
+      </p>
+    </exercise>
+    <exercise workspace="2.0in">
+      <p>
+      How many tribbles are on the space station after 3 days (72 hours)? Was Spock's calculation correct?  
+      </p>
+    </exercise>
+    <exercise workspace="2.0in">
+      <p>
+        What if the Tribble population grew linearly instead of exponetially? Use the points (0, 1) and (12, 11) to write a linear equation for population growth.
+      </p>
+      </exercise>
+      <exercise workspace="2.0in">
+      <p>
+        Populations rarely grow at a linear rate. But they can also not grow exponentially forever, due to limited resources (food, water, space, etc.) Spock mentions this as an assumption but does not use this in his calculation. What would the population curve look like if there were only enough resources for one million tribbles on the space station? Sketch the curve below.
+      </p>
+      </exercise>
+  </page>
+</worksheet>

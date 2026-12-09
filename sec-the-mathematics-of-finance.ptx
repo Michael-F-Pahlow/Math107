@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sec-the-mathematics-of-finance" label="sec-the-mathematics-of-finance">
+<title>The Mathematics of Finance</title>
+<page>
+  <p>
+    Use a calculator to complete the following exercises. Exercises are from <em>Finite Mathematics and Applied Calculus </em> by Frank Wilson (former GRC math instructor).
+  </p>
+  <exercise workspace="2.5in">
+    <p>
+      State Bank of Texas offers a five-year CD paying an annual rate of 4.25% simple interest with a minimum investment of $1000. How much will the CD be worth at maturity if the minimum amount is invested?
+    </p>
+  </exercise>
+  <exercise workspace="2.5in">
+    <p>
+      Resource Bank offers a three-month CD paying an annual rate of 2.59% compounded quarterly with a minimum investment of $10,000. What will the value of the CD be at maturity?
+    </p>
+  </exercise>
+  </page>
+  <page>
+    <exercise workspace="3.0in">
+    <p>
+      Medford Savings Bank offers a three-month CD paying an annual rate of 2% simple interest. Everbank.com offers a three-month CD paying an anuual rate of 1.98% compounded daily. Which CD is the better investment?
+    </p>
+  </exercise>
+  <exercise workspace="3.0in">
+    <p>
+     How long will it take for a $1000 investment in an account paying an annual rate of 3% compounded monthly to reach the same balance as an $1100 investment in an account paying an annual rate of 3.02% compounded annually?
+    </p>
+  </exercise>
+  </page>
+  <page>
+    <exercise workspace="3.0in">
+    <p>
+      The Harbor Capital Appreciation Fund has historically earned an average of 13.16% annually. Assuming the account continues to earn this same rate compounded monthly, what will the future value of an account with a  present value of $6200 be in 30 years if $250 contributions are made monthly?
+    </p>
+  </exercise>
+  <exercise workspace="3.0in">
+    <p>
+      An investor hopes to increase her retirement account to $1,000,000 by the time she retires in 35 years. The present value of the account is $2498.39. She expects her investment to earn an annual rate of 6.88% compounded monthly. What must her monthly investment be to reach her goal?
+    </p>
+  </exercise>
+  </page>
+  <page>
+    <exercise workspace="3.0in">
+    <p>
+      A Jeep Grand Cherokee Laredo has a MSRP of $25,665. A buyer gets an $8500 credit for her trade-in and finances the rest with a 72-month, 8.99% loan. Determine the amount of the monthly car payment.
+    </p>
+  </exercise>
+  <exercise workspace="3.0in">
+    <p>
+      A 3824-square-foot, six-bedroom, three-bath home is Queen Creek, Arizona was advertised for $302,691. A family finances 80 percent of the purchase price with a 5.75% loan. If the family makes $1500 payments monthly, how long will it take them to pay off the loan?
+    </p>
+  </exercise>
+  </page>
+</worksheet>

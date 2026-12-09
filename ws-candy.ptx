@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="ws-candy" label="ws-candy">
+<title>Candy!</title>
+<page>
+    <exercise workspace="1.0in">
+        <p>
+        For your candies, what are the individuals? What is the variable? Is it categorical or quantitative? 
+        </p>
+    </exercise>
+    <exercise>
+        <p>
+        Fill in the frequency table for your candy.
+        </p>
+        <tabular top="medium" bottom="medium" left="medium" right="medium">
+    <row>
+      <cell>
+        Color
+      </cell>
+      <cell>
+        Frequency (Count)
+      </cell>
+      <cell>
+        Relative Frequency (<percent/>)
+      </cell>
+    </row>
+    <row>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+    </row>
+    <row>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+    </row>
+    <row>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+    </row>
+    <row>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+    </row>
+    <row>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+    </row>
+     <row>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+      <cell> <m>\hspace{1.5in}</m>
+      </cell>
+    </row>
+  </tabular>
+    </exercise>
+    <exercise workspace="2.0in">
+        <p>
+          Draw a chart that best represents this data below.
+        </p>
+    </exercise>
+    </page>
+    <page>
+        <alert>
+Now assume that your candy is a sample of the population of all this type of candy.
+        </alert>
+    <exercise  workspace="1.0in">
+        <p>
+Assume that your sample is representative of the population of all this candy. The candy manufacturer claims that each color is made in the same proportion. Does your table from the first page agree with this claim? Explain. 
+        </p>
+    </exercise>
+    <exercise  workspace="1.0in">
+        <p>
+            Does the combined data from the class agree with this claim? Explain. 
+        </p>
+    </exercise>
+    <exercise  workspace="1.0in">
+        <p>
+            How does the sample size effect your belief in this claim? Explain.
+        </p>
+    </exercise>
+    </page>
+    <page>
+      <exercise>
+        <p>
+          Now choose one color. Use your table from the first page to estimate the proportion of candies of your chosen color in the population. 
+        </p>
+        <p>
+          My chosen color is:
+        </p>
+        <p>
+          Sample proportion:
+        </p>
+      </exercise>
+      <exercise workspace="0.75in">
+        <p>
+        Use a graphing calculator to calculate a 95% confidence interval for the proportion of your chosen color using your sample data.
+        </p>
+      </exercise>
+      <exercise workspace="0.75in">
+        <p>
+        Calculate a 95% confidence interval for the proportion of your chosen color using the combined class sample data. 
+        </p>
+      </exercise>
+      <exercise workspace="0.75in">
+        <p>
+        What happens to the confidence interval as the sample size increases? Why does this make sense?
+        </p>
+      </exercise>
+    </page>
+    <page>
+      <exercise workspace="2.0in">
+        <p>
+          What are some sources of bias in our data collection process?
+        </p>
+      </exercise>
+      <exercise workspace="2.0in">
+        <p>
+          Explain how we could figure in what percentages the colors are actually made.
+        </p>
+      </exercise>
+      </page>
+</worksheet>

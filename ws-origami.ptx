@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="ws-origami" label="ws-origami">
+<title>Origami</title>
+<page>
+    <p>
+      From <em>Project Origami</em> by Tom Hull
+    </p>
+  <p>
+    After you have folded your origami crane, carefully unfold it. Draw the crease lines on your paper for this model. Be careful only the solid lines in the figure below are the creases in the final model. The dashed lines are auxiliary creases made along the way.
+  </p>
+   <image width="100%">
+        <shortdescription>Crease pattern of an origami crane</shortdescription>
+        <prefigure label="pf-ogcrane" xmlns="https://prefigure.org">
+        <diagram dimensions="(400,400)">
+          <coordinates bbox="(0,0,20,20)">
+            <axes decorations="no" bounding-box="yes"/>
+              <line endpoints="((0,0),(20,20))" stroke = "black"/>
+              <line endpoints="((10,10),(16,10))" stroke = "black"/>
+              <line endpoints="((4,10),(16,10))" stroke = "black"/>
+              <line endpoints="((10,10),(10,16))" stroke = "black"/>
+              <line endpoints="((10,4),(10,10))" stroke = "black"/>
+              <line endpoints="((0,20),(20,0))" stroke = "black" dash="10 10"/>
+              <line endpoints="((4,10),(10,16))" stroke = "black"/>
+              <line endpoints="((10,16),(16,10))" stroke = "black" dash = "10 10"/>
+              <line endpoints="((16,10),(10,4))" stroke = "black"/>
+              <line endpoints="((10,4),(4,10))" stroke = "black" dash = "10 10"/>
+              <line endpoints="((0,10),(4,10))" stroke = "black" dash = "10 10"/>
+              <line endpoints="((10,20),(10,16))" stroke = "black" dash = "10 10"/>
+              <line endpoints="((16,10),(20,10))" stroke = "black" dash = "10 10"/>
+              <line endpoints="((10,0),(10,4))" stroke = "black" dash = "10 10"/>
+              <line endpoints="((0,0),(4,10))" stroke = "black"/>
+              <line endpoints="((0,20),(4,10))" stroke = "black"/>
+              <line endpoints="((10,16),(20,20))" stroke = "black"/>
+              <line endpoints="((0,20),(10,16))" stroke = "black"/>
+              <line endpoints="((16,10),(20,20))" stroke = "black"/>
+              <line endpoints="((16,10),(20,0))" stroke = "black"/>
+              <line endpoints="((10,4),(0,0))" stroke = "black"/>
+              <line endpoints="((20,0),(10,4))" stroke = "black"/>
+              <line endpoints="((11,20),(14,14))" stroke = "black"/>
+              <line endpoints="((20,11),(14,14))" stroke = "black"/>
+              <line endpoints="((0,9),(6,6))" stroke = "black"/>
+              <line endpoints="((9,0),(6,6))" stroke = "black"/>
+              <line endpoints="((0,3),(1,2))" stroke = "black"/>
+              <line endpoints="((2,2),(1,2))" stroke = "black"/>
+              <line endpoints="((2,2),(2,1))" stroke = "black"/>
+              <line endpoints="((2,1),(3,0))" stroke = "black"/>
+            </coordinates>
+          </diagram>
+        </prefigure>
+      </image>
+  </page>
+  <page>
+    <exercise workspace="1.0in">
+      <p>
+        Color the faces with as few colors as possible following the rule that no two regions that border the same crease line are the same color (just like states are colored on a map of the U.S.) What is the fewest number of colors that can be used?
+      </p>
+      </exercise>
+      <exercise workspace = "5.0in">
+        <p>
+          What will the coloring look like when you refold the model? Make an educated guess before you fold it back up to see what happens. Will this happen for every flat origami model? Explain.
+        </p>
+      </exercise>
+  </page>
+</worksheet>
