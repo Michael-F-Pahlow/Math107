@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+<!--xi:include href="docinfo.ptx"/-->
+<article xml:id="document" label="document">
+<title>Math 107 and 108 Course Materials</title>
+<xi:include href="frontmatter.ptx"/>
+<xi:include href="sec-problem-solving.ptx"/>
+<xi:include href="sec-descriptive-statistics.ptx"/>
+<xi:include href="sec-experimental-design.ptx"/>
+<xi:include href="sec-probability.ptx"/>
+<xi:include href="sec-growth-models.ptx"/>
+<xi:include href="sec-finance.ptx"/>
+<xi:include href="sec-graph-theory.ptx"/>
+<xi:include href="sec-scheduling.ptx"/>
+<xi:include href="sec-voting-theory.ptx"/>
+<xi:include href="sec-apportionment.ptx"/>
+<xi:include href="sec-number-systems.ptx"/>
+<xi:include href="sec-logic-gates.ptx"/>
+<xi:include href="sec-boolean-algebra.ptx"/>
+<xi:include href="sec-origami.ptx"/>
+<xi:include href="sec-fractals.ptx"/>
+<!--xi:include href="backmatter.ptx"/-->
+</article>
+</pretext>

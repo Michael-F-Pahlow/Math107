@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publication>
+  <source>
+    <directories external="../assets" generated="../generated-assets"/>
+  </source>
+  <html embed-button="yes">
+    <!--resources host="cdn"/-->
+    <!--brandlogo source="pretext-plus/icon.svg" url="https://pretext.plus"/-->
+    <css palette ="greens"/>
+    <knowl example="no" />
+    <calculator model = "geogebra-graphing"/>
+  </html>
+  <common>
+  <worksheet margin="0.75in"/>
+    <worksheet>
+      <running-header right="Math 108"/>
+      <first-page-header left="Name:" right="Math 108"/>
+    </worksheet>
+  </common>
+  <numbering>
+        <examples level="1"/>
+        <worksheets level="0"/>
+    </numbering>
+</publication>

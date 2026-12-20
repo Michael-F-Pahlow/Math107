@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project ptx-version="2">
   <targets>
-    <target name="website" format="html" output-dir="website" publication="website.ptx"/>
+    <target name="web" format="html" />
+    <target name="print" format="pdf" />
   </targets>
 </project>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<frontmatter xml:id="frontmatter" label="frontmatter">
+    <image source="grc-logo-green-2602.png">
+        <shortdescription>Green River College Logo</shortdescription>
+      </image>
+      <bibinfo>
+    <author>
+      
+      <personname>Michael Pahlow</personname>
+      <affiliation>
+        <department>Math Division</department>
+      <institution>Green River College</institution>
+      <location>Auburn, Washington</location>
+      </affiliation>
+      <email>mpahlow@greenriver.edu</email>
+    </author>
+    
+    <date><today/></date>
+     </bibinfo>
+        <titlepage>
+          <titlepage-items/>
+                  </titlepage>
+</frontmatter>
